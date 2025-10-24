@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>parametros nas funçoes</title>
+</head>
+
+<body>
+    <main>
+        <h1>CALCULO COM PARAMETRO</h1>
+    </main>
+
+    <section>
+        <h2>SOMAR</h2>
+        <input type="number" id="n1" placeholder="Insira um numero">
+        <input type="number" id="n2" placeholder="Insira um numero">
+        <button onclick="calcular('n1', 'n2', 'respSoma', '+')">CALCULAR</button>
+        <p id="respSoma"></p>
+    </section>
+     <section>
+        <h2>SUSTRAER</h2>
+        <input type="number" id="n3" placeholder="Insira um numero">
+        <input type="number" id="n4" placeholder="Insira um numero">
+        <button onclick="calcular('n3', 'n4', 'respSu', '-')">CALCULAR</button>
+        <p id="respSu"></p>
+    </section>
+     <section>
+        <h2>MULTIPLICAR</h3>
+        <input type="number" id="n5" placeholder="Insira um numero">
+        <input type="number" id="n6" placeholder="Insira um numero">
+        <button onclick="calcular('n5', 'n6', 'respMult', '*')">CALCULAR</button>
+        <p id="respMult"></p>
+    </section>
+     <section>
+        <h2>DIVIDIR</h3>
+        <input type="number" id="n7" placeholder="Insira um numero">
+        <input type="number" id="n8" placeholder="Insira um numero">
+        <button onclick="calcular('n7', 'n8', 'respDiv', '/')">CALCULAR</button>
+        <p id="respDiv"></p>
+    </section>
+  <h2 id="resultado"></h2>
+    </section>
+</body>
+
+</html>
